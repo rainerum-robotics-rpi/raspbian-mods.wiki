@@ -11,7 +11,6 @@ This article describes the details on how to create a VirtualBox Appliance with 
     5. Create virtual hard disk: keep it at *8.00 GB* and select as type *VMDK (Virtual Machine Disk)*
     6. Change current settings of the created VM and enable the *clipboard* in *General/Advanced* and the *PAE/NX* bit in *System/Processor*
     7. Enable *Host I/O Cache* on the *SATA Controller* in *Mass Storage* to get an extra performance boost
-    8. TODO: Disable all advanced VM settings (KVM ect.)
     8. Load the ISO image from step *1.* in the *optical drive*
 4. Start the VM and wait until the ISO file has been loaded and select to install the operating system. Follow all suggested instructions until the Raspberry Pi Desktop is loaded for the first time.
 5. Select to install the *Guest Extensions*. If the files on the virtual CDROM are not executable simply copy them over to the virtual hard disk and execute them from there.
