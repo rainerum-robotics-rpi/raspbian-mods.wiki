@@ -6,8 +6,9 @@ This article describes the details on how to create a slimline Raspbian image wi
 3. Write the extracted image file to an SD card that is larger than the file size of the image. Wait until the process has finished and extract the SD card.
 4. Insert the SD card in to a Raspberry Pi and attach a Display, Mouse and Keyboard. Start the Raspberry Pi  and wait until it has finished booting.
 5. Open a terminal window and execute one of both commands (choose the master branch the get the latest stable):
-    1. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/master/rpi-setup.sh | bash`
-    2. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/develop/rpi-setup.sh | bash`
+    1. `curl https://rainerum-robotics-rpi.github.io/raspbian-mods/rpi-setup.sh | bash`
+    2. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/master/rpi-setup.sh | bash`
+    3. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/develop/rpi-setup.sh | bash`
 
 ## Raspbian Image Preparation
 1. Use the *Raspberry Pi Configuration* tool from the start menu to configure the keymapping (for ex. en-uk).
