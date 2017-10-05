@@ -15,8 +15,9 @@ This article describes the details on how to create a VirtualBox Appliance with 
 4. Start the VM and wait until the ISO file has been loaded and select to install the operating system. Follow all suggested instructions until the Raspberry Pi Desktop is loaded for the first time.
 5. Select to install the *Guest Extensions*. If the files on the virtual CDROM are not executable simply copy them over to the virtual hard disk and execute them from there.
 6. Open a terminal window and execute one of both commands (choose the master branch the get the latest stable):
-    1. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/master/rpi-setup.sh | bash`
-    2. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/develop/rpi-setup.sh | bash`
+    1. `curl https://rainerum-robotics-rpi.github.io/raspbian-mods/rpi-setup.sh | bash`
+    2. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/master/rpi-setup.sh | bash`
+    3. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/develop/rpi-setup.sh | bash`
 
 ## VirtualBox Appliance Preparation
 1. Use the *Raspberry Pi Configuration* tool from the start menu to configure the keymapping (for ex. en-uk).
