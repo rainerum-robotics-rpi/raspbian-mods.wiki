@@ -6,13 +6,13 @@ This article describes the details on how to create a slimline Raspbian image wi
 3. Write the extracted image file to an SD card that is larger than the file size of the image. Wait until the process has finished and extract the SD card.
 4. Insert the SD card in to a Raspberry Pi and attach a Display, Mouse and Keyboard. Start the Raspberry Pi  and wait until it has finished booting.
 5. Open a terminal window and execute one of both commands (choose the master branch the get the latest stable):
-    1. `curl https://raw.githubusercontent.com/j54n1n/raspbian-mods/master/rpi-setup.sh | bash`
-    2. `curl https://raw.githubusercontent.com/j54n1n/raspbian-mods/develop/rpi-setup.sh | bash`
+    1. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/master/rpi-setup.sh | bash`
+    2. `curl https://raw.githubusercontent.com/rainerum-robotics-rpi/raspbian-mods/develop/rpi-setup.sh | bash`
 
 ## Raspbian Image Preparation
 1. Use the *Raspberry Pi Configuration* tool from the start menu to configure the keymapping (for ex. en-uk).
 2. Shutdown the Raspberry Pi and put the SD card in to the card reader slot of your computer.
 3. Read the SD card image with a [suitable tool](https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card). Name the file with a memorable name and with .img extension.
-4. Start VirtualBox and setup a [Raspberry Pi Desktop machine](https://github.com/j54n1n/raspbian-mods/releases/latest). Furthermore setup the VM to use [a shared folder](https://www.virtualbox.org/manual/UserManual.html#sharedfolders) to read the copied SD card image. Copy the image file in the selected folder.
+4. Start VirtualBox and setup a [Raspberry Pi Desktop machine](https://github.com/rainerum-robotics-rpi/raspbian-mods/releases/latest). Furthermore setup the VM to use [a shared folder](https://www.virtualbox.org/manual/UserManual.html#sharedfolders) to read the copied SD card image. Copy the image file in the selected folder.
 5. Start the VM and wait until it has finished loading and execute the command `prepare-rpi-image /path/to/raspberrypi-image-file.img`. After the script has finished it will create a new image file with *-slim* appended to its name.
 6. With the VM shut down compress the slim image with the ZIP tool.
