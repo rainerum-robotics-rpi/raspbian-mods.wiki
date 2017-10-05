@@ -3,7 +3,7 @@ This article describes the details on how to create a VirtualBox Appliance with 
 ## First Time Setup
 1. Grab the [latest ISO release from the Raspberry Pi Foundation website](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/).
 2. Download and install the [latest release for your system](https://www.virtualbox.org/wiki/Downloads), both the *platform package* and *extension pack*.
-3. [Create a virtual machine](https://www.virtualbox.org/manual/UserManual.html#gui-createvm) with following settings:
+3. [Create a virtual machine](https://www.virtualbox.org/manual/ch01.html#gui-createvm) with following settings:
     1. Name: *Raspberry Pi Desktop*
     2. Type: *Linux*
     3. Version: *Debian (32-bit)*
@@ -22,4 +22,4 @@ This article describes the details on how to create a VirtualBox Appliance with 
 1. Use the *Raspberry Pi Configuration* tool from the start menu to configure the keymapping (for ex. en-uk).
 2. Reboot the VM and select in the GRUB bootloader screen *Advanced options for Debian GNU/Linux* and then select *Debian GNU/Linux, with Linux U.VW.X-Y-686-pae (recovery mode)*.
 3. Wait until the terminal has finished loading and execute the command `prepare-vbox-appliance`. After the script has finished it will shut down the VM automatically.
-4. With the VM shut down export the image as an [appliance as explained in the documentation](https://www.virtualbox.org/manual/UserManual.html#ovf).
+4. With the VM shut down export the image as an [appliance as explained in the documentation](https://www.virtualbox.org/manual/ch01.html#ovf).
