@@ -22,5 +22,17 @@ This article describes the details on how to create a VirtualBox Appliance with 
 ## VirtualBox Appliance Preparation
 1. Use the *Raspberry Pi Configuration* tool from the start menu to configure the keymapping (for ex. en-uk).
 2. Reboot the VM and select in the GRUB bootloader screen *Advanced options for Debian GNU/Linux* and then select *Debian GNU/Linux, with Linux U.VW.X-Y-686-pae (recovery mode)*.
+    - If you can not get into the recovery shell try this instead:
+      In the GRUB2 menu select the recovery option and press the **e** key to edit the boot entry.
+      At the line with the linux kernel `linux /boot/vmlinuz-... ro single` append `init=/bin/bash` then press **F10** key to boot the system.
+      Once the terminal loaded type `mount –o remount, rw /` to remount the file system.
+      Type `/usr/local/bin/prepare-vbox-appliance` to execute the image preparation process.
+      Then execute following commands to shutdown the machine:
+      ```
+      sync
+      mount –o remount, ro /
+      echo 1 > /proc/sys/kernel/sysrq
+      echo o > /proc/sysrq-trigger
+      ```
 3. Wait until the terminal has finished loading and execute the command `prepare-vbox-appliance`. After the script has finished it will shut down the VM automatically.
 4. With the VM shut down export the image as an [appliance as explained in the documentation](https://www.virtualbox.org/manual/ch01.html#ovf).
