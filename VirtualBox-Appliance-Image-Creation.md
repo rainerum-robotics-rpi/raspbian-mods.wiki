@@ -9,7 +9,7 @@ This article describes the details on how to create a VirtualBox Appliance with 
     3. Version: *Debian (32-bit)*
     4. RAM: leave it at *1024 MB*
     5. Create virtual hard disk: keep it at *40.00 GB* and select as type *VMDK (Virtual Machine Disk)*
-    6. Change current settings of the created VM and enable the *clipboard* in *General/Advanced* and the *PAE/NX* bit in *System/Processor*
+    6. Change current settings of the created VM and enable the *clipboard* in *General/Advanced*, set *64 MB* in *Display/Screen* and enable the *PAE/NX* bit in *System/Processor*
     7. Enable *Host I/O Cache* on the *SATA Controller* in *Mass Storage* to get an extra performance boost
     8. Load the ISO image from step *1.* in the *optical drive*
 4. Start the VM and wait until the ISO file has been loaded and select to install the operating system. Follow all suggested instructions until the Raspberry Pi Desktop is loaded for the first time.
